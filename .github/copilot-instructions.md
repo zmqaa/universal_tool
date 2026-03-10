@@ -1,0 +1,5 @@
+- This project is a GitHub Pages compatible Vite + React + TypeScript single-page app.
+- Keep navigation static-host friendly by using HashRouter for page switching.
+- Add new tools as independent pages under src/pages and wire them into the sidebar and router.
+- Put reusable parsing and transformation logic in src/lib instead of page components.
+- Preserve the existing visual language: warm paper background, bold cards, and teal/orange accents.
