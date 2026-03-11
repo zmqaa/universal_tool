@@ -12,6 +12,11 @@ const navItems = [
     description: "按行文本转 SQL、IN 子句、引号列表或 JSON 数组。",
   },
   {
+    to: "/sql-keyword-case",
+    title: "SQL 关键字标准化",
+    description: "把 select、insert、where 等关键字统一成大写或小写。",
+  },
+  {
     to: "/json-explorer",
     title: "JSON 展开器",
     description: "格式化压缩 JSON，并用树形结构展开查看。",

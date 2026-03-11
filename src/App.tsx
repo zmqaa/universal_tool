@@ -2,6 +2,7 @@ import { Navigate, Route, Routes } from "react-router-dom";
 import { Sidebar } from "./components/Sidebar";
 import { HomePage } from "./pages/HomePage";
 import { JsonExplorerPage } from "./pages/JsonExplorerPage";
+import { SqlKeywordCasePage } from "./pages/SqlKeywordCasePage";
 import { TextWorkbenchPage } from "./pages/TextWorkbenchPage";
 
 export default function App() {
@@ -15,7 +16,7 @@ export default function App() {
               <p className="eyebrow">Universal Tool Station</p>
               <h1>Tool Station</h1>
             </div>
-            <p className="lead">批量文本处理和 JSON 阅读工具。</p>
+            <p className="lead">批量文本处理、SQL 整理和 JSON 阅读工具。</p>
           </section>
         </header>
 
@@ -23,6 +24,7 @@ export default function App() {
           <Routes>
             <Route path="/" element={<HomePage />} />
             <Route path="/text-workbench" element={<TextWorkbenchPage />} />
+            <Route path="/sql-keyword-case" element={<SqlKeywordCasePage />} />
             <Route path="/json-explorer" element={<JsonExplorerPage />} />
             <Route path="*" element={<Navigate to="/" replace />} />
           </Routes>

@@ -7,6 +7,11 @@ const modules = [
     description: "按行文本转 SQL、列表和 JSON 数组。",
   },
   {
+    title: "SQL 关键字标准化",
+    href: "/sql-keyword-case",
+    description: "统一 select、insert、join、where 等关键字大小写，同时保留原排版。",
+  },
+  {
     title: "JSON 展开器",
     href: "/json-explorer",
     description: "格式化压缩 JSON，并按树形结构展开查看。",
